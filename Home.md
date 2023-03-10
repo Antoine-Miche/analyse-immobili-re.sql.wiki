@@ -1,0 +1,1 @@
+Dans le cadre de mes études, j'ai effectué une analyse des biens immobiliers en créant une base de données immobilière. J'ai ensuite utilisé des requêtes sur cette base pour obtenir les résultats principaux.
